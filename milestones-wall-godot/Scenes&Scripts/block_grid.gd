@@ -34,4 +34,5 @@ func assign_block_ids():
 
 func _on_block_pressed(pos : Vector2i) -> void:
 	block_clicked.emit(pos)
+
 	

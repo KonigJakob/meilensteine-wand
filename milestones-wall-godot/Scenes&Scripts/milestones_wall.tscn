@@ -37,15 +37,15 @@ layout_mode = 2
 
 [node name="Block3" parent="BlockGrid" unique_id=1426131710 instance=ExtResource("2_jm54s")]
 layout_mode = 2
-is_display_case = true
 block_year = ""
 block_name = ""
+is_display_case = true
 
 [node name="Block4" parent="BlockGrid" unique_id=226807454 instance=ExtResource("2_jm54s")]
 layout_mode = 2
-is_display_case = true
 block_year = ""
 block_name = ""
+is_display_case = true
 
 [node name="Block5" parent="BlockGrid" unique_id=526381928 instance=ExtResource("2_jm54s")]
 layout_mode = 2
@@ -252,3 +252,5 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_rqtvv")
 expand_mode = 2
+
+[node name="NavigationManager" type="Node" parent="." unique_id=1911770757]
