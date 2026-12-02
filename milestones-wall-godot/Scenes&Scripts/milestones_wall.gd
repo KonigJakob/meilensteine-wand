@@ -7,7 +7,6 @@ func _ready() -> void:
 
 func _on_blocked_clicked(pos : Vector2i) -> void:
 	##color_adjecent_blocks(pos)
-	color_block(pos)
 	pass
 
 func color_adjecent_blocks(pos) -> void:

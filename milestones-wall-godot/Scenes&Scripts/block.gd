@@ -39,10 +39,17 @@ func set_up() -> void:
 
 
 func _on_focus_entered() -> void:
+	block_background_color.color = Color.YELLOW_GREEN
 	pass # Replace with function body.
 
 
 func _on_focus_exited() -> void:
+	if is_display_case: 
+		block_background_color.color = Color.GREEN_YELLOW
+	else: 
+		block_background_color.color = default_color
+		
+	
 	pass # Replace with function body.
 
 
