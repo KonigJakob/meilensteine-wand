@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://dnkc6x0enm14l"]
+[gd_scene format=3 uid="uid://dnkc6x0enm14l"]
 
 [ext_resource type="Script" uid="uid://c437lc8d7pptr" path="res://Scenes&Scripts/info_screen.gd" id="1_sb43p"]
 
-[node name="Screen" type="Panel"]
+[node name="Screen" type="Panel" unique_id=2131177996]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -10,7 +10,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_sb43p")
 
-[node name="Title" type="Label" parent="."]
+[node name="Title" type="Label" parent="." unique_id=1648464829]
 layout_mode = 0
 offset_left = 26.0
 offset_top = 31.0
@@ -18,7 +18,7 @@ offset_right = 66.0
 offset_bottom = 54.0
 text = "Game Titel"
 
-[node name="GameInfo" type="Label" parent="."]
+[node name="GameInfo" type="Label" parent="." unique_id=2130008202]
 layout_mode = 0
 offset_left = 25.0
 offset_top = 88.0

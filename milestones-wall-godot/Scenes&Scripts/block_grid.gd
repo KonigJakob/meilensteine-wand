@@ -2,6 +2,11 @@ extends GridContainer
 
 class_name BlockGrid
 
+##BlockGrid assigns a position to each block based on position on the grid (x,y).
+##It contains a dictionary that links each block to their position (blocks_by_position)
+##and and a simple array with all the blocks.
+##Emits a singal when any of the blocks is clicked alongside its position.
+
 @export var rows : int = 6
 var blocks : Array
 
@@ -19,7 +24,7 @@ func assign_block_ids():
 	for i in range(blocks.size()):
 		var pos = Vector2i(x_pos, y_pos)
 		blocks[i].button_up.connect(_on_block_pressed.bind(pos))
-		blocks[i].block_id = pos
+		blocks[i].block_pos = pos
 		blocks_by_position[pos] = blocks[i]
 		x_pos += 1
 		if x_pos == columns:
@@ -28,6 +33,5 @@ func assign_block_ids():
 		pos = Vector2i(x_pos, y_pos)
 
 func _on_block_pressed(pos : Vector2i) -> void:
-	print(pos)
 	block_clicked.emit(pos)
 	

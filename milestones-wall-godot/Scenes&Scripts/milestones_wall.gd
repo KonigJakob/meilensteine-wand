@@ -6,7 +6,8 @@ func _ready() -> void:
 	block_grid.block_clicked.connect(_on_blocked_clicked)
 
 func _on_blocked_clicked(pos : Vector2i) -> void:
-	color_adjecent_blocks(pos)
+	##color_adjecent_blocks(pos)
+	color_block(pos)
 	pass
 
 func color_adjecent_blocks(pos) -> void:
@@ -27,3 +28,7 @@ func clear_block_background_colors() -> void:
 	for b in block_grid.blocks:
 		if b.is_display_case: continue
 		b.block_background_color.color = b.default_color
+		
+func color_block(pos) -> void:
+	clear_block_background_colors()
+	block_grid.blocks_by_position[pos].block_background_color.color = Color.BLUE
