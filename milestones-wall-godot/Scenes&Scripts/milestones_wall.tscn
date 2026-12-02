@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://du3l0xxrpuytr" path="res://Scenes&Scripts/block_grid.gd" id="1_jm54s"]
 [ext_resource type="Texture2D" uid="uid://d12xqd8071atr" path="res://Assets/Untitled.png" id="1_rqtvv"]
 [ext_resource type="PackedScene" uid="uid://dmj7twbunuocm" path="res://Scenes&Scripts/block.tscn" id="2_jm54s"]
+[ext_resource type="Script" uid="uid://cytbu4gxxlnru" path="res://Scenes&Scripts/block_info_loader.gd" id="5_ada1d"]
 
 [node name="MilestonesWall" type="Control" unique_id=380691645 node_paths=PackedStringArray("block_grid")]
 layout_mode = 3
@@ -254,3 +255,6 @@ texture = ExtResource("1_rqtvv")
 expand_mode = 2
 
 [node name="NavigationManager" type="Node" parent="." unique_id=1911770757]
+
+[node name="BlockInfoLoader" type="Node" parent="." unique_id=1748702915]
+script = ExtResource("5_ada1d")
