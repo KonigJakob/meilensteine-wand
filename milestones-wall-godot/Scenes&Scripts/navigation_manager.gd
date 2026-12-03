@@ -15,20 +15,6 @@ func _process(delta: float) -> void:
 		Input.is_action_just_pressed("ui_left") or
 		Input.is_action_just_pressed("ui_right")):
 			blocks_grid.blocks[0].grab_focus.call_deferred()
-			
-	if get_viewport().gui_get_focus_owner() != null:
-		if (get_viewport().gui_get_focus_owner().block_pos.x == 10 or 
-			get_viewport().gui_get_focus_owner().block_pos.x == 0 or
-			get_viewport().gui_get_focus_owner().block_pos.y == 5 or
-			get_viewport().gui_get_focus_owner().block_pos.y == 0):
-				var edge_block = get_viewport().gui_get_focus_owner()
-				if (Input.is_action_just_pressed("ui_up") or 
-					Input.is_action_just_pressed("ui_down") or 
-					Input.is_action_just_pressed("ui_left") or
-					Input.is_action_just_pressed("ui_right")):
-						edge_block.grab_focus.call_deferred()
-		
-	pass
 	
 func _set_up_block_navigation() -> void:
 	var dirs := {
@@ -44,3 +30,5 @@ func _set_up_block_navigation() -> void:
 			if blocks_grid.blocks_by_position.has(neighbor_pos):
 				var neighbor = blocks_grid.blocks_by_position[neighbor_pos]
 				b.set_focus_neighbor(side, b.get_path_to(neighbor))
+			else:
+				b.set_focus_neighbor(side, b.get_path_to(b))
