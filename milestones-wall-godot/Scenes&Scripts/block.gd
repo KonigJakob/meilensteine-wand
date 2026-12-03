@@ -43,9 +43,7 @@ func _on_focus_entered() -> void:
 	var tween = get_tree().create_tween()
 	tween.tween_property(self,"scale",Vector2(0.75, 0.75),0.2).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
 	tween.tween_property(self,"scale",Vector2(1, 1),0.2).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_SINE)
-	
 	pass # Replace with function body.
-
 
 func _on_focus_exited() -> void:
 	if is_display_case: 
@@ -53,9 +51,6 @@ func _on_focus_exited() -> void:
 	
 	else: 
 		block_background_color.color = default_color
-		
-		
-	
 	pass # Replace with function body.
 
 
