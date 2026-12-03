@@ -3,7 +3,7 @@ extends Node
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	#_set_up_block_navigation()
+	_set_up_block_navigation()
 	pass # Replace with function body.
 
 
@@ -17,11 +17,16 @@ func _process(delta: float) -> void:
 	pass
 	
 func _set_up_block_navigation() -> void:
+	var dirs := {
+		SIDE_LEFT: Vector2i(-1, 0),
+		SIDE_RIGHT: Vector2i(1, 0),
+		SIDE_TOP: Vector2i(0, -1),
+		SIDE_BOTTOM: Vector2i(0, 1),
+	}
+
 	for b in blocks_grid.blocks:
-		if b.block_pos.x == 0 or b.block_pos.x == blocks_grid.columns:
-			print(b.block_pos)
-			continue
-		else:
-			print(b.block_pos)
-			b.set_focus_neighbor(SIDE_LEFT,blocks_grid.blocks_by_position[b.block_pos-Vector2i(-1,0)].get_path())
-	pass
+		for side in dirs:
+			var neighbor_pos: Vector2i = b.block_pos + dirs[side]
+			if blocks_grid.blocks_by_position.has(neighbor_pos):
+				var neighbor = blocks_grid.blocks_by_position[neighbor_pos]
+				b.set_focus_neighbor(side, b.get_path_to(neighbor))
