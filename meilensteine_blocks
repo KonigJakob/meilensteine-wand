@@ -1,29 +1,497 @@
 {
 	"block_0": {
-        "block_id": "xxx",
-		"block_year": "xxx",
-        "block_name": "GameTitle",
+        "block_id": "001",
+		"block_year": "1975",
+        "block_name": "Dungeon",
         "block_developer": "Developer",
         "block_icon": "link",
         "block_info_de": "xxx",
         "block_info_en": "xxx"
 	},
     "block_1": {
-        "block_id": "xxx",
-		"block_year": "xxx",
-        "block_name": "GameTitle",
+        "block_id": "002",
+		"block_year": "1975",
+        "block_name": "Gunfight",
         "block_developer": "Developer",
         "block_icon": "link",
         "block_info_de": "xxx",
         "block_info_en": "xxx"
 	},
-    "block_n": {
-        "block_id": "xxx",
-		"block_year": "xxx",
-        "block_name": "GameTitle",
+    "block_3": {
+        "block_id": "003",
+		"block_year": "1976",
+        "block_name": "Adventure",
         "block_developer": "Developer",
         "block_icon": "link",
         "block_info_de": "xxx",
         "block_info_en": "xxx"
-	}
+	},
+      "block_4": {
+        "block_id": "004",
+		"block_year": "1980",
+        "block_name": "Defender",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_5": {
+        "block_id": "005",
+		"block_year": "1982",
+        "block_name": "Pitfall!",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_6": {
+        "block_id": "006",
+		"block_year": "1982",
+        "block_name": "E.T.",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_7": {
+        "block_id": "007",
+		"block_year": "1980",
+        "block_name": "Pac-Man",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_8": {
+        "block_id": "008",
+		"block_year": "1980",
+        "block_name": "Mystery House(?)",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_9": {
+        "block_id": "009",
+		"block_year": "xxx",
+        "block_name": "xxx",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_10": {
+        "block_id": "010",
+		"block_year": "1982",
+        "block_name": "Microsoft Flight Simulator",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_11": {
+        "block_id": "011",
+		"block_year": "1983",
+        "block_name": "Archon",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_12": {
+        "block_id": "012",
+		"block_year": "1983",
+        "block_name": "M.U.L.E.",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_13": {
+        "block_id": "013",
+		"block_year": "1984",
+        "block_name": "Karate Champ",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_14": {
+        "block_id": "014",
+		"block_year": "1983",
+        "block_name": "The Activision Decathlon",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_15": {
+        "block_id": "015",
+		"block_year": "1983",
+        "block_name": "Kool-Aid Man",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_16": {
+        "block_id": "016",
+		"block_year": "1983",
+        "block_name": "Dragon's Lair",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_17": {
+        "block_id": "017",
+		"block_year": "1984",
+        "block_name": "Marble Madness",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_18": {
+        "block_id": "018",
+		"block_year": "1984",
+        "block_name": "Elite",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_19": {
+        "block_id": "019",
+		"block_year": "1985",
+        "block_name": "Golden Oldies Vol.1",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_20": {
+        "block_id": "020",
+		"block_year": "1985",
+        "block_name": "The Bard's Tale",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_21": {
+        "block_id": "021",
+		"block_year": "1985",
+        "block_name": "Balance of Power",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_22": {
+        "block_id": "022",
+		"block_year": "1987",
+        "block_name": "Leisure Suit Larry",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_23": {
+        "block_id": "023",
+		"block_year": "1987",
+        "block_name": "After Burner",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_24": {
+        "block_id": "024",
+		"block_year": "1987",
+        "block_name": "Maniac Mansion",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_25": {
+        "block_id": "025",
+		"block_year": "1986",
+        "block_name": "Defender of the Crown",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_26": {
+        "block_id": "026",
+		"block_year": "1986",
+        "block_name": "Legend of Zelda",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_27": {
+        "block_id": "027",
+		"block_year": "1987",
+        "block_name": "Kingdom of Kroz",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_28": {
+        "block_id": "028",
+		"block_year": "1988",
+        "block_name": "Super Mario Bros. 3",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_29": {
+        "block_id": "029",
+		"block_year": "1989",
+        "block_name": "Herzog 2",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_30": {
+        "block_id": "030",
+		"block_year": "1989",
+        "block_name": "Populous",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_31": {
+        "block_id": "031",
+		"block_year": "1989",
+        "block_name": "Prince of Persia",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_32": {
+        "block_id": "032",
+		"block_year": "1991",
+        "block_name": "Street Fighter 2",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_33": {
+        "block_id": "033",
+		"block_year": "1991",
+        "block_name": "Sonic the Hedgehog",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_34": {
+        "block_id": "034",
+		"block_year": "1991",
+        "block_name": "Lemmings",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_35": {
+        "block_id": "035",
+		"block_year": "1990",
+        "block_name": "Simcity",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_36": {
+        "block_id": "036",
+		"block_year": "1989",
+        "block_name": "Mine Sweeper",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+      "block_37": {
+        "block_id": "037",
+		"block_year": "1992",
+        "block_name": "Zool",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+      "block_38": {
+        "block_id": "038",
+		"block_year": "1993",
+        "block_name": "Myst",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+	},
+
+     "block_39": {
+        "block_id": "039",
+		"block_year": "1993",
+        "block_name": "Doom",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_40": {
+        "block_id": "040",
+		"block_year": "1995",
+        "block_name": "Worms",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_41": {
+        "block_id": "041",
+		"block_year": "1995",
+        "block_name": "Descent",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_42": {
+        "block_id": "042",
+		"block_year": "1997",
+        "block_name": "Ultima Online",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_43": {
+        "block_id": "043",
+		"block_year": "1998",
+        "block_name": "Snake",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_44": {
+        "block_id": "044",
+		"block_year": "1998",
+        "block_name": "Metal Gear Solid",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_45": {
+        "block_id": "045",
+		"block_year": "1996",
+        "block_name": "Tamagotchi",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_46": {
+        "block_id": "046",
+		"block_year": "1996",
+        "block_name": "Pokémon",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_47": {
+        "block_id": "047",
+		"block_year": "xxx",
+        "block_name": "Lara Croft",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_48": {
+        "block_id": "048",
+		"block_year": "2000",
+        "block_name": "Police 911",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_49": {
+        "block_id": "049",
+		"block_year": "2000",
+        "block_name": "Diablo 2",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+     "block_50": {
+        "block_id": "050",
+		"block_year": "2000",
+        "block_name": "Sims",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    },
+
+     "block_51": {
+        "block_id": "051",
+		"block_year": "xxx",
+        "block_name": "Far Cry",
+        "block_developer": "Developer",
+        "block_icon": "link",
+        "block_info_de": "xxx",
+        "block_info_en": "xxx"
+    }
+
 }
