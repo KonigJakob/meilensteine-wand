@@ -1,5 +1,6 @@
 extends Node
 @export var blocks_grid : BlockGrid
+var block_size_x : int 
 var dirs := {
 		SIDE_LEFT: Vector2i(-1, 0),
 		SIDE_RIGHT: Vector2i(1, 0),
@@ -10,14 +11,16 @@ var dirs := {
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	_set_up_block_navigation()
+	var first_block : BlockData = blocks_grid.get_child(0)
+	block_size_x = first_block.size.x
 	pass # Replace with function body.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("ui_right"):
-		scroll_blocks(dirs[SIDE_RIGHT])
 	if Input.is_action_just_pressed("ui_left"):
+		scroll_blocks(dirs[SIDE_RIGHT])
+	if Input.is_action_just_pressed("ui_right"):
 		scroll_blocks(dirs[SIDE_LEFT])
 	if get_viewport().gui_get_focus_owner() == null:
 		if (Input.is_action_just_pressed("ui_up") or 
@@ -38,6 +41,6 @@ func _set_up_block_navigation() -> void:
 				b.set_focus_neighbor(side, b.get_path_to(b))
 				
 func scroll_blocks(direction:Vector2) -> void:
-	blocks_grid.position += direction * Vector2(150, 0)
+	blocks_grid.position += direction * Vector2(block_size_x, 0)
 	
 	pass
