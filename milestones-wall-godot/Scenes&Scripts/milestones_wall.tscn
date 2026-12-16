@@ -255,8 +255,9 @@ grow_vertical = 2
 texture = ExtResource("1_rqtvv")
 expand_mode = 2
 
-[node name="NavigationManager" type="Node" parent="." unique_id=1911770757]
+[node name="NavigationManager" type="Node" parent="." unique_id=1911770757 node_paths=PackedStringArray("blocks_grid")]
 script = ExtResource("5_c7r21")
+blocks_grid = NodePath("../BlockGrid")
 
 [node name="BlockInfoLoader" type="Node" parent="." unique_id=1748702915]
 script = ExtResource("5_ada1d")

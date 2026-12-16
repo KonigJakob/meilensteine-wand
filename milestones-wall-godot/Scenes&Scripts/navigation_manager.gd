@@ -1,5 +1,11 @@
 extends Node
-@onready var blocks_grid = $"../BlockGrid"
+@export var blocks_grid : BlockGrid
+var dirs := {
+		SIDE_LEFT: Vector2i(-1, 0),
+		SIDE_RIGHT: Vector2i(1, 0),
+		SIDE_TOP: Vector2i(0, -1),
+		SIDE_BOTTOM: Vector2i(0, 1),
+	}
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -9,6 +15,10 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	if Input.is_action_just_pressed("ui_right"):
+		scroll_blocks(dirs[SIDE_RIGHT])
+	if Input.is_action_just_pressed("ui_left"):
+		scroll_blocks(dirs[SIDE_LEFT])
 	if get_viewport().gui_get_focus_owner() == null:
 		if (Input.is_action_just_pressed("ui_up") or 
 		Input.is_action_just_pressed("ui_down") or 
@@ -17,13 +27,7 @@ func _process(delta: float) -> void:
 			blocks_grid.blocks[0].grab_focus.call_deferred()
 	
 func _set_up_block_navigation() -> void:
-	var dirs := {
-		SIDE_LEFT: Vector2i(-1, 0),
-		SIDE_RIGHT: Vector2i(1, 0),
-		SIDE_TOP: Vector2i(0, -1),
-		SIDE_BOTTOM: Vector2i(0, 1),
-	}
-
+	
 	for b in blocks_grid.blocks:
 		for side in dirs:
 			var neighbor_pos: Vector2i = b.block_pos + dirs[side]
@@ -32,3 +36,8 @@ func _set_up_block_navigation() -> void:
 				b.set_focus_neighbor(side, b.get_path_to(neighbor))
 			else:
 				b.set_focus_neighbor(side, b.get_path_to(b))
+				
+func scroll_blocks(direction:Vector2) -> void:
+	blocks_grid.position += direction * Vector2(150, 0)
+	
+	pass
