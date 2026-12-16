@@ -17,6 +17,19 @@ signal block_clicked
 func _ready() -> void:
 	blocks = get_children()
 	assign_block_ids()
+	if BlockInfoLoader.block_array.is_empty():
+		BlockInfoLoader.blocks_loaded.connect(add_blocks_to_grid)
+	else:
+		add_blocks_to_grid()
+	
+func add_blocks_to_grid() -> void:
+	var current_blocks : Array = get_children()
+	for block in current_blocks:
+		remove_child(block)
+		block.queue_free()
+	for b in BlockInfoLoader.block_array:
+		self.add_child(b)
+	pass
 	
 func assign_block_ids():
 	var x_pos = 0

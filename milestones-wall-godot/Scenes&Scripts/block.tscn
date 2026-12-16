@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://dhobgfiargdv3" path="res://Scenes&Scripts/block.gd" id="3_xqb2a"]
 [ext_resource type="FontFile" uid="uid://c8yxg62ge4346" path="res://Assets/Fonts/Visitor BRK Ten Pro.otf" id="4_ixpuh"]
 
-[node name="Block" type="TextureButton" unique_id=1907651517]
+[node name="Block" type="TextureButton" unique_id=1907651517 node_paths=PackedStringArray("block_icon_texture", "block_year_label", "block_title_label")]
 custom_minimum_size = Vector2(150, 150)
 anchors_preset = -1
 anchor_right = 0.035
@@ -17,6 +17,9 @@ pivot_offset = Vector2(75, 75)
 ignore_texture_size = true
 stretch_mode = 4
 script = ExtResource("3_xqb2a")
+block_icon_texture = NodePath("VBoxContainer/Block_Texture")
+block_year_label = NodePath("VBoxContainer/Block_Year")
+block_title_label = NodePath("VBoxContainer/Block_Title")
 
 [node name="Block_Background" type="ColorRect" parent="." unique_id=1559677585]
 layout_mode = 1

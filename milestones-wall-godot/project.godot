@@ -19,6 +19,10 @@ run/main_scene="uid://cvmjoincqik4"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+BlockInfoLoader="*uid://cytbu4gxxlnru"
+
 [display]
 
 window/size/viewport_width=1920
